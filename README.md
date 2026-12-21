@@ -1,18 +1,20 @@
-# First Palindromic String in an Array
+# Compound Growth in a Banking System (CSA06)
 
 **Name:** S. Uma  
 **Register No:** 192525054
 
-File: `first_palindrome.py`
+File: `compound_growth.py`
 
-Returns the first palindrome in a list of strings, using two pointers.
-
-- Time: O(n × m), where n is the number of strings and m the longest length
-- Extra space: O(1)
+| Method | Multiplications |
+|---|---|
+| Brute force | Θ(n) |
+| Divide and conquer | Θ(n) |
+| Fast exponentiation | Θ(log n) |
+| Precomputed table (n ≤ 600) | 599 once, then one lookup per g^n |
 
 ## How to run
 Requires Python 3.
 
 ```
-python3 first_palindrome.py
+python3 compound_growth.py
 ```
