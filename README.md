@@ -1,10 +1,13 @@
-# Compound Growth in a Banking System (CSA06)
+# Compound Growth in a Banking System (CSA06 Assignment 1 - CO1)
 
 **Name:** S. Uma  
 **Register No:** 192525054
 
-File: `compound_growth.py`
+## Files
+- `CSA06_Assignment1_192525054.docx`: assignment with the Task 2 answer
+- `compound_growth.py`: code comparing the algorithms by counting multiplications
 
+## Algorithms
 | Method | Multiplications |
 |---|---|
 | Brute force | Θ(n) |
